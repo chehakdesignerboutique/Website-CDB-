@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Cart</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h2>Your Cart</h2>
+
+<div id="cart-items"></div>
+
+<button onclick="checkout()">Checkout</button>
+
+<script>
+
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+let html="";
+
+let total=0;
+
+cart.forEach(item=>{
+
+total+=item.price;
+
+html+=`<p>${item.name} - ₹${item.price}</p>`;
+
+});
+
+html+=`<h3>Total: ₹${total}</h3>`;
+
+document.getElementById("cart-items").innerHTML=html;
+
+function checkout(){
+
+alert("Payment integration coming soon");
+
+}
+
+</script>
+
+</body>
+</html>

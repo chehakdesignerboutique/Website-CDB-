@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Chehak Designer Boutique</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Chehak Boutique</div>
+
+<input type="text" id="search" placeholder="Search designs..." onkeyup="searchProducts()">
+
+<nav>
+
+<button onclick="filterProducts('all')">All</button>
+<button onclick="filterProducts('lehenga')">Lehenga</button>
+<button onclick="filterProducts('suit')">Suit</button>
+<button onclick="filterProducts('blouse')">Blouse</button>
+
+</nav>
+
+<a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+
+</header>
+
+
+<section class="products" id="product-list"></section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
